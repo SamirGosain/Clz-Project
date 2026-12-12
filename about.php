@@ -1,0 +1,5 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>About | College Event Hub</title><link rel="stylesheet" href="assets/css/style.css"></head><body>
+<?php include 'includes/header.php'; ?>
+<section class="page-hero"><span class="eyebrow">GET TO KNOW US</span><h1>About College Event Hub</h1><p>A simple place to discover what's happening around campus.</p></section>
+<section class="section narrow"><h2>Our purpose</h2><p>College Event Hub is a web platform created to share information about college events such as sports, training sessions and cultural programmes. It helps students discover activities and register their interest in one place.</p><p>This project has been developed for educational purposes by Samir Gosain to improve practical understanding of frontend and backend web development.</p><div class="note"><strong>Project goal</strong><p>To practise building a complete web application using HTML, CSS, JavaScript, PHP and MySQL.</p></div></section>
+<?php include 'includes/footer.php'; ?></body></html>

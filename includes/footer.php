@@ -1,0 +1,1 @@
+<footer class="footer"><p>© <?= date('Y') ?> College Event Hub · Made for educational purposes</p><a href="admin/login.php">Admin</a></footer>
